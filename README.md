@@ -1,44 +1,31 @@
-# Hi, I'm Ibrahim Akilah
+# Ibrahim Akilah
 
-**Computer Engineering Graduate | Software Development | Norway**
+Computer Engineering graduate (Bachelor in Engineering – Computer Science, software development) from the University of Agder, 2025.
 
-I'm a Computer Engineering graduate specializing in Software Development from the University of Agder (2025).
+I am looking for junior roles in software development and technical IT, with a particular interest in backend development.
 
-My experience comes primarily from academic projects involving application development, databases, software architecture, and collaborative development.
+## Skills from studies and academic projects
 
-I'm interested in junior software development opportunities, particularly Java and backend development.
+- **Languages:** C++ (including object-oriented programming), C, Python, JavaScript, SQL
+- **Frameworks and libraries:** React Native, Expo, OpenCV, .NET (basics)
+- **Databases:** MySQL, Firebase (Cloud Firestore), PostgreSQL (basic)
+- **Tools:** Git, Jira, Docker, Figma
+- **Cloud and monitoring (bachelor thesis, team project):** AWS EKS, Kubernetes, Locust, Prometheus, Grafana
 
-### Technical Skills
+## Academic projects
 
-- **Programming:** Java, C#, Python, JavaScript, SQL
-- **Frameworks:** .NET, React Native, Expo
-- **Databases:** PostgreSQL, Firebase
-- **Development Tools:** Git, GitHub, Docker, Jira
-- **Academic Cloud Experience:** AWS, Kubernetes, Amazon EKS
+**Task Tracker** – two-person team project, University of Agder, 2024  
+Android task management app built with React Native, Expo and Firebase. Implemented features include sign-up and login (email and Google), tasks and subtasks with deadlines, categories and priorities, and storage in Cloud Firestore. Editing, notifications and search were not completed. I was the team's Scrum Master.
 
-### Academic Projects
+**Bachelor thesis: Monolithic vs. Microservices Architecture** – three-person team project, University of Agder, 2024  
+A comparison of the two architectures in terms of scalability, maintainability and performance. The team deployed and load-tested the monolithic and microservices versions of Spring PetClinic on AWS EKS with Docker and Kubernetes, and measured response time, throughput and resource usage with Locust, Prometheus and Grafana.
 
-**Task Tracker — Mobile Application (Team Project)**
+## Learning goals
 
-A task management application developed using React Native, Expo, and Firebase.
+- Java and backend development
+- Building a REST API project
+- Database design, testing and code quality
 
-- Features include authentication, task management, subtasks, priorities, deadlines, and reminders.
-- Participated in planning, UI design, implementation, and testing.
-
-**Bachelor Thesis — Monolithic vs. Microservices Architecture (Team Project)**
-
-A practical comparison of monolithic and microservices architectures.
-
-- Worked with Docker, Kubernetes, and AWS EKS in an academic testing environment.
-- Explored performance, scalability, and resource utilization under different workloads.
-- Used tools including Locust, Prometheus, and Grafana.
-
-### Next Learning Goals
-
-- Strengthen Java and backend development skills
-- Build a practical REST API project
-- Improve database design, testing, and code quality
-
-### Connect
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/ibrahim-akilah)
